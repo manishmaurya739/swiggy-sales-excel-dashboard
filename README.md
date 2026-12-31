@@ -1,4 +1,4 @@
-# # Swiggy Sales & Order Analysis — Interactive Excel Dashboard
+# Swiggy Sales & Order Analysis — Interactive Excel Dashboard
 
 An interactive Microsoft Excel dashboard analyzing **197.43K Swiggy orders** worth **₹53.01M** in total sales to track revenue trends, customer ratings, and state-wise performance.
 
